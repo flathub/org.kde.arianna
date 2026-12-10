@@ -66,8 +66,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/frameworks/6.27/baloo-6.27.0.tar.xz",
-                    "sha256": "6b226118bde28e81217f8cd6129f6e24c5d422bd7a322fe682e592b028b72db7",
+                    "url": "https://download.kde.org/stable/frameworks/6.32/baloo-6.32.0.tar.xz",
+                    "sha256": "305c0e41dab070cac27d2e9530a81aab95157dd76c1c00ffe87d1ad08734dad7",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8762,
@@ -87,8 +87,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/arianna-26.08.3.tar.xz",
-                    "sha256": "913cd04fbfb11c548f118a17d650c0316edd76d989351f0320a0f3bf9ed53806",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/arianna-26.12.0.tar.xz",
+                    "sha256": "3e539d16b1dede64f0c1a1a2971f4c7e4d799e28f41393d9c8d683e1d61cd211",
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "anitya",
