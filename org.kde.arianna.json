@@ -1,7 +1,7 @@
 {
     "id": "org.kde.arianna",
     "runtime": "org.kde.Platform",
-    "runtime-version": "6.11",
+    "runtime-version": "6.12",
     "sdk": "org.kde.Sdk",
     "base": "io.qt.qtwebengine.BaseApp",
     "base-version": "6.11",
@@ -87,8 +87,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/arianna-26.08.3.tar.xz",
-                    "sha256": "913cd04fbfb11c548f118a17d650c0316edd76d989351f0320a0f3bf9ed53806",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/arianna-26.12.0.tar.xz",
+                    "sha256": "3e539d16b1dede64f0c1a1a2971f4c7e4d799e28f41393d9c8d683e1d61cd211",
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "anitya",
